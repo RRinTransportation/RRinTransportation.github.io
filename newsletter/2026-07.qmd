@@ -1,0 +1,107 @@
+---
+title: "RERITE Newsletter — July 2026"
+date: "2026-07-29"
+description: "RERITE Newsletter — July 2026"
+categories: [monthly]
+---
+
+::: {.newsletter-content}
+
+[![](../images/Newsletter/2026-07/image1.jpg){width=50% fig-align="center"}](https://www.rerite.org/)
+
+Dear RERITERs,
+
+Welcome to the newsletter of the **Reproducible Research in Transportation (RERITE)** working group. We'll use this space to share brief updates, highlight opportunities to collaborate, and recognize the contributions that move our work forward. The goal is to  keep it lightweight, useful, and easy to scan.
+
+
+## What we've been working on
+
+- **[Topical collection on Reproducible Research in Transportation](https://link.springer.com/collections/dgachijbgi)**
+
+ This collection in European Transport Research Review aims to highlight the importance of reproducibility in transportation research, fostering advancements and enhancing the credibility of scientific findings. Three studies are already published, while others have been accepted recently or are still under review.
+
+[![](../images/Newsletter/2026-07/image3.png){width=100% fig-align="center"}](https://link.springer.com/collections/dgachijbgi)
+
+[![](../images/Newsletter/2026-07/image4.png){width=100% fig-align="center"}](https://link.springer.com/collections/dgachijbgi)
+
+- **[Open Science Workshop at IEEE IV 2026](https://www.rerite.org/ivs-2026/)**
+
+  In May, RERITE celebrated open datasets, benchmarks, and testbeds at the IV Symposium held in Detroit, MI. The workshop gathered researchers to share the latest research infrastructure and discuss where the field needs to go. One theme that came up is the need for standards to combat the heterogeneity of transportation settings. Professor Henry Liu, the General Chair of IV 2026 and the director of MCity and UMTRI at the University of Michigan, openly recognized that open science is “really needed in transportation” and commends RERITE’s efforts. 
+
+## What's coming up
+
+- **[IEEE ITSC 2026 Workshop](https://i24motion.org/camp2026)** (15 September 2026) - The Trajectory Data Camp 2026 workshop, co-organized by RERITE, brings together leading researchers and practitioners working on trajectory data collection, analytics, and real-world ITS applications. The goal is to translate data into safer and more efficient transportation systems.
+
+- **[hEART 2026 Lecture](https://heart2026.fr/phd-school)** (28 September 2026) - A lecture dedicated to reproducible research in transportation will be given during the PhD school. The objectives are (1) to introduce the fundamental concepts of reproducible research, (2) to guide the documentation of data and projects, and (3) to encourage collaboration within the transportation community. 
+
+- **[hEART 2026 Prize](https://www.rerite.org/heart-2026-prize.html)** (September 29 - October 1, 2026) – This prize recognizes short papers (2000–3000 words) that have been accepted for presentation at hEART 2026 and submit reproducible data, code, and/or models to RERITE. To participate, please fill out the **[Google Form](https://docs.google.com/forms/d/e/1FAIpQLSfdwuXdMT3k8yTh_oGjBY0hZsVnxt-GwO4m2Gn3WvnbKnxXPQ/viewform?usp=header) by 31 July 2026**.
+
+## Ways to get involved
+
+### Call for interest: special issue on “Evaluations & datasets for transportation research” 
+We are collecting needs and wish lists in preparation of two special issues that will be published on Transportation Research: Part C (TRC) and IEEE Transactions on Intelligent Transportation Systems (T-ITS). Please fill out this **[Google form](https://forms.gle/7ggEkAPZe6QKrNoG7) by 30 September 2026**.
+
+
+### Call for nominations: your papers for reproducibility student projects
+As part of our initiative to promote transparency and reproducibility in transportation research, we are offering a series of Master’s projects focused on reproducing influential papers. If you would like to nominate one of your papers for reproducibility, please fill out this **[Google form](https://forms.gle/Yv2i3EoPYoBoPDhr8)**. 
+
+
+### Call for volunteers
+
+We’re looking for volunteers to support several initiatives across communications, data, and open science. If you are interested in any of the roles listed below, please fill out this **[Google form](https://docs.google.com/forms/d/e/1FAIpQLSeCnzBI1E76eOK-p_UTNsJrtcbflaLrngPwqyGkoD_Jd-T23g/viewform?usp=header)**.
+
+Communication & Content
+- Website Manager - Familiarity with basic design in HTML to maintain site updates, fix broken links and improve layout.
+- Digital Content Manager  – Familiarity with graphic design and copywriting to assist with social media calendars and newsletter drafts. 
+
+
+Data & Research Support
+- Data & ML Specialists – Benchmark Datasets – Familiarity with Python, data cleaning, and ML basics to help curate and standardize benchmark datasets for the repository.
+- Data & ML Specialists – Scientific Study – Familiarity with Python and data analysis to contribute to the next study on measuring reproducibility. 
+
+
+## Shout-outs & thanks
+
+Welcome to our new volunteers:
+
+- Sunbola Zatmi Kanj — Newsletter Manager
+- Yadu Shaji Nair — Digital Content Manager
+- Alex Carroll, Community Moderator;
+- Narayana Raju, Rajagopal Sugumar, Mohammad Yazdizadeh, Data & ML Specialists; 
+- Görkem Akyol, Open Resources Curator;
+- Jung-Hoon Cho, Open Science Audit Team;
+- Ruixuan Zhang & Tianyi Jiang, Reproducibility Tutorial Fellows. 
+
+
+## Resources & links
+
+- [Awesome-RERITE](https://www.rerite.org/awesome-rerite.html) a list of open datasets and tools in transportation research
+- [Data Explorer](https://www.rerite.org/MOST/explorer.html) a dashboard to explore papers with available data or code.
+- [Hands-on Tutorial](https://www.rerite.org/itsc24-rr-tutorial/): step-by-step guidance on reproducible workflows in transportation research. 
+
+[![](../images/Newsletter/2026-07/image2.png){width=100% fig-align="center"}](https://www.rerite.org/awesome-rerite.html)
+
+[![](../images/Newsletter/2026-07/image5.png){width=100% fig-align="center"}](https://www.rerite.org/itsc24-rr-tutorial/)
+
+***
+[Join our main communication space on Discord](https://discord.gg/4Tyfy7Fqp).
+
+Would you like to share any resources, news, or events of interest?
+
+***
+## Contact
+
+**Newsletter Manager**
+
+[Sunbola Zatmi Kanj](mailto:sunbola.zatmikanj@entpe.fr)
+
+**Communication Officer**
+
+[Silvia Varotto](mailto:silviafrancesca.varotto@entpe.fr)
+
+Join our
+[mailing list](https://groups.google.com/g/rerite/)
+and
+[LinkedIn group](https://www.linkedin.com/groups/10084451).
+
+:::
