@@ -30,6 +30,18 @@ RERITE is a global working group of volunteers who are passionate about practici
 <div class="news-slide">
 ::: {.news-card}
 ::: {.news-date}
+Deadline: Sep 2026
+:::
+
+### [Call for Interest: Evaluations & Datasets for Transportation Research](https://forms.gle/7ggEkAPZe6QKrNoG7)
+
+Share your needs and wish lists for upcoming special issues in *Transportation Research Part C* and *IEEE Transactions on Intelligent Transportation Systems*. The spotlight links directly to the survey.
+:::
+</div>
+
+<div class="news-slide">
+::: {.news-card}
+::: {.news-date}
 June 2026
 :::
 
