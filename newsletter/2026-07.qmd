@@ -1,5 +1,5 @@
 ---
-title: "RERITE Newsletter — July 2026"
+title: "July 2026 Newsletter"
 date: "2026-07-29"
 description: "RERITE Newsletter — July 2026"
 categories: [monthly]
