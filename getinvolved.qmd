@@ -21,32 +21,32 @@ If you are looking for specific ways to contribute, check out the current opport
   </thead>
   <tbody>
     <tr>
-      <td>Communication &amp; Content</td>
-      <td>Website Manager / Webmaster</td>
-      <td>Familiarity with HTML, basic web design, Quarto, and team coordination</td>
-      <td>Maintain and update the website, fix broken links, improve layout, and coordinate changes with the team.</td>
-      <td><span class="badge-status badge-open">Searching</span></td>
+      <td data-label="Area">Communication &amp; Content</td>
+      <td data-label="Role Needed">Website Manager / Webmaster</td>
+      <td data-label="Skills / Requirements">Familiarity with HTML, basic web design, Quarto, and team coordination</td>
+      <td data-label="Tasks">Maintain and update the website, fix broken links, improve layout, and coordinate changes with the team.</td>
+      <td data-label="Status"><span class="badge-status badge-open">Searching</span></td>
     </tr>
     <tr>
-      <td>Communication &amp; Content</td>
-      <td>Digital Content Manager</td>
-      <td>Graphic design and copywriting</td>
-      <td>Assist with social media calendars and newsletter drafts.</td>
-      <td><span class="badge-status badge-open">Searching</span></td>
+      <td data-label="Area">Communication &amp; Content</td>
+      <td data-label="Role Needed">Digital Content Manager</td>
+      <td data-label="Skills / Requirements">Graphic design and copywriting</td>
+      <td data-label="Tasks">Assist with social media calendars and newsletter drafts.</td>
+      <td data-label="Status"><span class="badge-status badge-open">Searching</span></td>
     </tr>
     <tr>
-      <td>Data &amp; Research Support</td>
-      <td>Data &amp; ML Specialists – Benchmark Datasets</td>
-      <td>Python, data cleaning, and ML basics</td>
-      <td>Help curate and standardize benchmark datasets for the repository.</td>
-      <td><span class="badge-status badge-open">Searching</span></td>
+      <td data-label="Area">Data &amp; Research Support</td>
+      <td data-label="Role Needed">Data &amp; ML Specialists – Benchmark Datasets</td>
+      <td data-label="Skills / Requirements">Python, data cleaning, and ML basics</td>
+      <td data-label="Tasks">Help curate and standardize benchmark datasets for the repository.</td>
+      <td data-label="Status"><span class="badge-status badge-open">Searching</span></td>
     </tr>
     <tr>
-      <td>Data &amp; Research Support</td>
-      <td>Data &amp; ML Specialists – Scientific Study</td>
-      <td>Python and data analysis</td>
-      <td>Contribute to the next scientific study on measuring reproducibility.</td>
-      <td><span class="badge-status badge-open">Searching</span></td>
+      <td data-label="Area">Data &amp; Research Support</td>
+      <td data-label="Role Needed">Data &amp; ML Specialists – Scientific Study</td>
+      <td data-label="Skills / Requirements">Python and data analysis</td>
+      <td data-label="Tasks">Contribute to the next scientific study on measuring reproducibility.</td>
+      <td data-label="Status"><span class="badge-status badge-open">Searching</span></td>
     </tr>
   </tbody>
 </table>

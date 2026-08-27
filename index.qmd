@@ -2,282 +2,445 @@
 title: "REproducible Research In Transportation Engineering"
 subtitle: "Advancing Open Science and Transparency in Transportation Research"
 page-layout: full
+body-classes: homepage
+anchor-sections: false
 ---
 
-::: {.hero-section}
-::: {.hero-content}
-::: {.vision-box}
-**Our vision:** 
-A transportation community where open science, reproducible research and replicable studies are the norms, advancing scientific rigour, accelerating innovation and fostering translation into practice.
-:::
+```{=html}
+<section class="home-hero">
+  <div class="home-route-motif" aria-hidden="true"></div>
+  <div class="home-hero-inner">
+    <div class="home-hero-copy">
+      <p class="home-eyebrow">RERITE Working Group</p>
+      <h1>A transportation community for open science, reproducible research and replicable studies.</h1>
+      <p class="home-hero-lede">We are a global community committed to open science, transparent methods, and research that others can confidently reproduce and build upon—advancing scientific rigour, accelerating innovation and fostering translation into practice.</p>
+      <div class="home-hero-actions">
+        <a class="btn home-hero-action home-hero-action--primary" href="about.html">Explore our mission</a>
+        <a class="btn home-hero-action home-hero-action--secondary" href="getinvolved.html">Join the community</a>
+      </div>
+    </div>
+  </div>
+</section>
+```
 
-RERITE is a global working group of volunteers who are passionate about practicing and promoting Reproducible Research (RR) in Transportation Engineering. 
-
-::: {.hero-cta}
-[Learn About Our Mission](about.qmd){.btn .btn-primary}
-[Get Involved](getinvolved.qmd){.btn .btn-primary}
-[Subscribe](https://groups.google.com/g/rerite/){.btn .btn-primary}
-:::
-:::
-:::
-
-## Spotlights
+```{=html}
+<section class="home-section home-section--spotlights">
+<div class="home-section-heading">
+  <div>
+    <p class="home-eyebrow">What's happening</p>
+    <h2>Spotlights</h2>
+  </div>
+  <p>New opportunities, recent events, and practical resources from across the RERITE community.</p>
+</div>
+```
 
 <div class="news-carousel-container">
-<div class="news-carousel">
-<div class="news-carousel-track">
+<div class="news-carousel" role="region" aria-roledescription="carousel" aria-label="Spotlights">
+<div class="news-carousel-track" id="spotlight-track">
 
 <div class="news-slide">
 ::: {.news-card}
+```{=html}
+<div class="news-card-visual news-card-visual--graphic visual-survey" aria-hidden="true">
+  <span>01</span><strong>Data · Evaluation · Benchmarks</strong>
+</div>
+```
+::: {.news-card-content}
 ::: {.news-date}
-Deadline: Sep 2026
+Opportunity · Deadline Sep 2026
 :::
 
 ### [Call for Interest: Evaluations & Datasets for Transportation Research](https://forms.gle/7ggEkAPZe6QKrNoG7)
 
-Share your needs and wish lists for upcoming special issues in *Transportation Research Part C* and *IEEE Transactions on Intelligent Transportation Systems*. The spotlight links directly to the survey.
+Share your needs and wish lists for upcoming special issues in *Transportation Research Part C* and *IEEE Transactions on Intelligent Transportation Systems*.
+:::
 :::
 </div>
 
 <div class="news-slide">
 ::: {.news-card}
+```{=html}
+<div class="news-card-visual news-card-visual--graphic visual-ivs" aria-hidden="true">
+  <span>IV 2026</span><strong>Trustworthy &amp;<br>Open Science</strong>
+</div>
+```
+::: {.news-card-content}
 ::: {.news-date}
-June 2026
+Workshop · June 2026
 :::
 
 ### [IEEE IV 2026: Trustworthy and Open Science for Intelligent Vehicles](https://www.rerite.org/ivs-2026/)
 
 Explore the workshop program, speakers, resources, link hub, and photo gallery from RERITE's IEEE Intelligent Vehicles Symposium 2026 workshop.
 :::
+:::
 </div>
 
 <div class="news-slide">
 ::: {.news-card}
+```{=html}
+<div class="news-card-visual news-card-visual--graphic visual-prize" aria-hidden="true">
+  <span>hEART 2026</span><strong>Reproducible<br>Research Prize</strong>
+</div>
+```
+::: {.news-card-content}
 ::: {.news-date}
-June 2026
+Prize · Paris 2026
 :::
 
 ### [Reproducible Research Prize at hEART 2026](heart-2026-prize.qmd)
 
-We're launching the Reproducible Research Prize 2026 at the hEART Conference 2026 in Paris, recognizing accepted short papers that submit reproducible data, code, and/or models. Submit your repository!
+Recognizing accepted papers that make their data, code, and models reproducible and reusable.
+:::
 :::
 </div>
 
 <div class="news-slide">
 ::: {.news-card}
+```{=html}
+<div class="news-card-visual news-card-visual--graphic visual-collection" aria-hidden="true">
+  <span>Open call</span><strong>Reproducible Research<br>in Transportation</strong>
+</div>
+```
+::: {.news-card-content}
 ::: {.news-date}
-Ongoing
+Special collection · Ongoing
 :::
 
 ### [ETRR Special Collection](activities/2025-05-30-etrr-special-collection.qmd)
 
-We're guest-editing a topical collection on "Reproducible Research in Transportation" for European Transport Research Review (ETRR). Submit your work!
+We're guest-editing a topical collection for *European Transport Research Review*. Submit your work.
+:::
 :::
 </div>
 
 
 <div class="news-slide">
 ::: {.news-card}
+```{=html}
+<div class="news-card-visual">
+  <img src="images/home/spotlight-itsc-2025.webp" width="960" height="640" alt="Cathy Wu delivering the opening remarks at the ITSC 2025 RERITE tutorial" loading="lazy" decoding="async">
+</div>
+```
+::: {.news-card-content}
 ::: {.news-date}
-Nov 2025
+Tutorial · Nov 2025
 :::
 
 ### [ITSC 2025 Tutorial](activities/2025-11-18-itsc25-tutorial.qmd)
 
-Our half-day tutorial "Reproducibility in Transportation Research 2.0 – Reproducible Manuscripts" was successfully held at ITSC 2025, bringing together researchers for hands-on training in reproducible workflows.
+Our half-day tutorial brought researchers together for hands-on training in reproducible manuscripts and workflows.
+:::
 :::
 </div>
 
 
 <div class="news-slide">
 ::: {.news-card}
+```{=html}
+<div class="news-card-visual">
+  <img src="images/home/spotlight-lyon-2025.webp" width="960" height="444" alt="Michail Makridis presenting reproducibility research at ENTPE in Lyon" loading="lazy" decoding="async">
+</div>
+```
+::: {.news-card-content}
 ::: {.news-date}
-Sep 2025
+Presentation · Sep 2025
 :::
 
 ### [Lyon Presentation: Reproducibility in Transportation Research](activities/2025-09-30-lyon-presentation.qmd)
 
 Dr. Michail Makridis presented work on "Reproducibility in transportation research: First insights from transport simulation studies" at ENTPE in Lyon, France.
 :::
+:::
 </div>
 
 
 <div class="news-slide">
 ::: {.news-card}
+```{=html}
+<div class="news-card-visual">
+  <img src="images/home/spotlight-cps-2025.webp" width="960" height="720" alt="RERITE and CPS-VO tutorial organizers and attendees gathered after the session" loading="lazy" decoding="async">
+</div>
+```
+::: {.news-card-content}
 ::: {.news-date}
-May 2025
+Tutorial · May 2025
 :::
 
 ### [CPS-IoT Week 2025 Tutorial](activities/2025-05-01-cps-iot-week-tutorial.qmd)
 
 Organized a tutorial with CPS Virtual Organization on "Going Public with Your CPS Code and Data" at CPS-IoT Week 2025.
 :::
+:::
 </div>
 
 <div class="news-slide">
 ::: {.news-card}
+```{=html}
+<div class="news-card-visual">
+  <img src="images/home/spotlight-trs-2025.webp" width="960" height="723" alt="Ruth Lu presenting RERITE research at the Transportation Research Symposium 2025" loading="lazy" decoding="async">
+</div>
+```
+::: {.news-card-content}
 ::: {.news-date}
-Apr 2025
+Presentation · Apr 2025
 :::
 
 ### [TRS 2025 Rotterdam Presentation](activities/2025-04-15-trs-rotterdam-presentation.qmd)
 
 Ruth Lu presented our work using Large Language Models (LLMs) to assess data and code availability in transportation research at the Transportation Research Symposium.
 :::
+:::
 </div>
 
 <div class="news-slide">
 ::: {.news-card}
+```{=html}
+<div class="news-card-visual">
+  <img src="images/home/spotlight-itsc-2024.webp" width="960" height="640" alt="Presenters at the ITSC 2024 reproducible research tutorial" loading="lazy" decoding="async">
+</div>
+```
+::: {.news-card-content}
 ::: {.news-date}
-Sep 2024
+Tutorial · Sep 2024
 :::
 
 ### [ITSC 2024 Tutorial](activities/2024-09-15-itsc24-tutorial-materials.qmd)
 
-We hosted a hands-on tutorial on Reproducibility in Transportation Research at ITSC 2024. Our hands-on tutorial on "Reproducibility in Transportation Research" at ITSC 2024 materials are now freely available online.
+Our hands-on tutorial materials—including slides, code examples, and participant resources—are freely available online.
+:::
 :::
 </div>
 </div>
 
-<button class="carousel-btn carousel-btn-prev" onclick="moveCarousel(-1)">‹</button>
-<button class="carousel-btn carousel-btn-next" onclick="moveCarousel(1)">›</button>
+<button class="carousel-btn carousel-btn-prev" type="button" aria-label="Previous spotlights" aria-controls="spotlight-track">‹</button>
+<button class="carousel-btn carousel-btn-next" type="button" aria-label="Next spotlights" aria-controls="spotlight-track">›</button>
 
-<div class="carousel-dots"></div>
+<div class="carousel-dots" role="group" aria-label="Choose spotlight page"></div>
+<p class="carousel-status" aria-live="polite"></p>
 </div>
 </div>
 
 <script>
-let currentSlide = 0;
-let slidesToShow = 3;
-let totalSlides = 0;
+(() => {
+  const carousel = document.querySelector('.news-carousel');
+  const track = carousel?.querySelector('.news-carousel-track');
+  const slides = Array.from(carousel?.querySelectorAll('.news-slide') || []);
+  const dotsContainer = carousel?.querySelector('.carousel-dots');
+  const status = carousel?.querySelector('.carousel-status');
+  const previousButton = carousel?.querySelector('.carousel-btn-prev');
+  const nextButton = carousel?.querySelector('.carousel-btn-next');
 
-function initCarousel() {
-  const track = document.querySelector('.news-carousel-track');
-  const slides = document.querySelectorAll('.news-slide');
-  const dotsContainer = document.querySelector('.carousel-dots');
-  
-  if (!track || !slides.length) return;
-  
-  totalSlides = slides.length;
-  const maxSlide = totalSlides - slidesToShow;
-  
-  // Create dots for each possible position
-  dotsContainer.innerHTML = '';
-  for (let i = 0; i <= maxSlide; i++) {
-    const dot = document.createElement('span');
-    dot.className = 'carousel-dot';
-    if (i === 0) dot.classList.add('active');
-    dot.onclick = () => goToSlide(i);
-    dotsContainer.appendChild(dot);
+  if (!carousel || !track || !slides.length || !dotsContainer || !previousButton || !nextButton) {
+    return;
   }
-  
-  // Force initial update
-  currentSlide = 0;
-  updateCarousel();
-  
-  // Ensure layout is calculated
-  setTimeout(() => updateCarousel(), 100);
-}
 
-function updateCarousel() {
-  const track = document.querySelector('.news-carousel-track');
-  const slides = document.querySelectorAll('.news-slide');
-  
-  if (!track || !slides.length) return;
-  
-  // Get actual slide width from first slide
-  const firstSlide = slides[0];
-  const slideWidth = firstSlide.offsetWidth;
-  const offset = -currentSlide * slideWidth;
-  
-  track.style.transform = `translateX(${offset}px)`;
-  
-  // Update dots
-  const dots = document.querySelectorAll('.carousel-dot');
-  dots.forEach((dot, index) => {
-    dot.classList.toggle('active', index === currentSlide);
+  let currentSlide = 0;
+  let slidesToShow = 2;
+  let resizeFrame;
+  let touchStartX = 0;
+  let touchStartY = 0;
+
+  const getSlidesToShow = () => carousel.getBoundingClientRect().width <= 760 ? 1 : 2;
+
+  const getMaxSlide = () => Math.max(0, slides.length - slidesToShow);
+
+  const createDots = () => {
+    dotsContainer.replaceChildren();
+
+    for (let index = 0; index <= getMaxSlide(); index += 1) {
+      const dot = document.createElement('button');
+      const lastVisibleSlide = Math.min(index + slidesToShow, slides.length);
+      dot.type = 'button';
+      dot.className = 'carousel-dot';
+      dot.setAttribute('aria-label', `Show spotlights ${index + 1} through ${lastVisibleSlide}`);
+      dot.addEventListener('click', () => goToSlide(index));
+      dotsContainer.appendChild(dot);
+    }
+  };
+
+  const updateCarousel = () => {
+    const slideWidth = slides[0].getBoundingClientRect().width;
+    currentSlide = Math.min(Math.max(currentSlide, 0), getMaxSlide());
+    const lastVisibleSlide = Math.min(currentSlide + slidesToShow, slides.length);
+    track.style.transform = `translateX(${-currentSlide * slideWidth}px)`;
+
+    dotsContainer.querySelectorAll('.carousel-dot').forEach((dot, index) => {
+      const isActive = index === currentSlide;
+      dot.classList.toggle('active', isActive);
+      if (isActive) {
+        dot.setAttribute('aria-current', 'true');
+      } else {
+        dot.removeAttribute('aria-current');
+      }
+    });
+
+    previousButton.disabled = currentSlide === 0;
+    nextButton.disabled = currentSlide === getMaxSlide();
+
+    if (status) {
+      status.textContent = `Showing spotlights ${currentSlide + 1}–${lastVisibleSlide} of ${slides.length}`;
+    }
+
+    slides.forEach((slide, index) => {
+      const isVisible = index >= currentSlide && index < lastVisibleSlide;
+      slide.setAttribute('aria-hidden', isVisible ? 'false' : 'true');
+      if ('inert' in slide) {
+        slide.inert = !isVisible;
+      } else {
+        slide.querySelectorAll('a, button, input, select, textarea, [tabindex]').forEach((element) => {
+          if (!isVisible) {
+            if (!element.hasAttribute('data-carousel-tabindex')) {
+              element.dataset.carouselTabindex = element.getAttribute('tabindex') || '';
+            }
+            element.setAttribute('tabindex', '-1');
+          } else if (element.hasAttribute('data-carousel-tabindex')) {
+            const previousTabindex = element.dataset.carouselTabindex;
+            if (previousTabindex) {
+              element.setAttribute('tabindex', previousTabindex);
+            } else {
+              element.removeAttribute('tabindex');
+            }
+            delete element.dataset.carouselTabindex;
+          }
+        });
+      }
+    });
+  };
+
+  function goToSlide(index) {
+    currentSlide = Math.min(Math.max(index, 0), getMaxSlide());
+    updateCarousel();
+  }
+
+  const moveCarousel = (direction) => goToSlide(currentSlide + direction);
+
+  const initializeCarousel = () => {
+    slidesToShow = getSlidesToShow();
+    createDots();
+    updateCarousel();
+    requestAnimationFrame(updateCarousel);
+  };
+
+  previousButton.addEventListener('click', () => moveCarousel(-1));
+  nextButton.addEventListener('click', () => moveCarousel(1));
+
+  carousel.addEventListener('touchstart', (event) => {
+    const touch = event.changedTouches[0];
+    touchStartX = touch.clientX;
+    touchStartY = touch.clientY;
+  }, { passive: true });
+
+  carousel.addEventListener('touchend', (event) => {
+    const touch = event.changedTouches[0];
+    const horizontalDistance = touch.clientX - touchStartX;
+    const verticalDistance = touch.clientY - touchStartY;
+
+    if (Math.abs(horizontalDistance) > 40 && Math.abs(horizontalDistance) > Math.abs(verticalDistance)) {
+      moveCarousel(horizontalDistance > 0 ? -1 : 1);
+    }
+  }, { passive: true });
+
+  window.addEventListener('resize', () => {
+    cancelAnimationFrame(resizeFrame);
+    resizeFrame = requestAnimationFrame(() => {
+      const nextSlidesToShow = getSlidesToShow();
+      if (nextSlidesToShow !== slidesToShow) {
+        slidesToShow = nextSlidesToShow;
+        currentSlide = Math.min(currentSlide, getMaxSlide());
+        createDots();
+      }
+      updateCarousel();
+    });
   });
-  
-  // Update button states
-  const prevBtn = document.querySelector('.carousel-btn-prev');
-  const nextBtn = document.querySelector('.carousel-btn-next');
-  const maxSlide = totalSlides - slidesToShow;
-  
-  if (prevBtn && nextBtn) {
-    prevBtn.style.opacity = currentSlide === 0 ? '0.3' : '1';
-    nextBtn.style.opacity = currentSlide >= maxSlide ? '0.3' : '1';
-    prevBtn.style.cursor = currentSlide === 0 ? 'default' : 'pointer';
-    nextBtn.style.cursor = currentSlide >= maxSlide ? 'default' : 'pointer';
-  }
-}
 
-function moveCarousel(direction) {
-  const maxSlide = totalSlides - slidesToShow;
-  currentSlide += direction;
-  if (currentSlide < 0) currentSlide = 0;
-  if (currentSlide > maxSlide) currentSlide = maxSlide;
-  updateCarousel();
-}
-
-function goToSlide(index) {
-  currentSlide = index;
-  updateCarousel();
-}
-
-// Initialize on page load
-if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', initCarousel);
-} else {
-  initCarousel();
-}
-
-// Responsive: adjust slides shown on smaller screens
-function handleResize() {
-  const width = window.innerWidth;
-  if (width < 768) {
-    slidesToShow = 1;
-  } else if (width < 1024) {
-    slidesToShow = 2;
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initializeCarousel, { once: true });
   } else {
-    slidesToShow = 3;
+    initializeCarousel();
   }
-  currentSlide = Math.min(currentSlide, totalSlides - slidesToShow);
-  initCarousel();
-}
-
-window.addEventListener('resize', handleResize);
-window.addEventListener('load', initCarousel);
-handleResize();
+})();
 </script>
 
 ::: {.view-all}
 [View All Activities →](activities.qmd)
 :::
+```{=html}
+</section>
+```
 
-## Learn more
+```{=html}
+<section class="home-practices" aria-labelledby="practices-title">
+  <div class="home-practices-inner">
+    <div class="home-section-heading home-section-heading--light">
+      <div>
+        <p class="home-eyebrow">Why reproducibility matters</p>
+        <h2 id="practices-title">Research that travels farther.</h2>
+      </div>
+      <p>Clear methods and reusable research artifacts help good ideas move across teams, tools, and real-world transportation systems.</p>
+    </div>
+    <div class="home-practice-grid">
+      <article class="home-practice">
+        <span class="home-practice-index">01</span>
+        <h3>Open methods</h3>
+        <p>Make the path from question to result visible, understandable, and easier to examine.</p>
+      </article>
+      <article class="home-practice">
+        <span class="home-practice-index">02</span>
+        <h3>Reusable artifacts</h3>
+        <p>Share code, data, models, and workflows so others can adapt and extend the work.</p>
+      </article>
+      <article class="home-practice">
+        <span class="home-practice-index">03</span>
+        <h3>Transparent evidence</h3>
+        <p>Build confidence in research findings through clear provenance and repeatable analysis.</p>
+      </article>
+    </div>
+  </div>
+</section>
 
-::: {.start-cards}
-::: {.start-card}
-### Learn About Our Mission
+<section class="home-section home-section--start" aria-labelledby="start-title">
+  <div class="home-section-heading">
+    <div>
+      <p class="home-eyebrow">Explore RERITE</p>
+      <h2 id="start-title">Start here</h2>
+    </div>
+    <p>Learn about the working group, use our open resources, or help advance reproducible transportation research.</p>
+  </div>
 
-Discover our vision for advancing reproducible research in transportation engineering.
+  <div class="start-cards">
+    <article class="start-card">
+      <span class="start-card-index">01</span>
+      <h3>Our mission</h3>
+      <p>Discover our vision for advancing reproducible research in transportation engineering.</p>
+      <a href="about.html">Learn about RERITE <span aria-hidden="true">→</span></a>
+    </article>
+    <article class="start-card">
+      <span class="start-card-index">02</span>
+      <h3>Activities &amp; resources</h3>
+      <p>Explore workshops, tutorials, publications, and practical open-science materials.</p>
+      <a href="activities.html">Browse the work <span aria-hidden="true">→</span></a>
+    </article>
+    <article class="start-card">
+      <span class="start-card-index">03</span>
+      <h3>Join the community</h3>
+      <p>Connect with peers and contribute to better research practices across transportation.</p>
+      <a href="getinvolved.html">Get involved <span aria-hidden="true">→</span></a>
+    </article>
+  </div>
+</section>
 
-[Read More →](about.qmd)
-:::
-
-::: {.start-card}
-### View Our Activities
-
-See our workshops, tutorials, and publications advancing open science.
-
-[Explore →](activities.qmd)
-:::
-
-::: {.start-card}
-### Get Involved
-
-Join our community and contribute to reproducible research practices.
-
-[Join Us →](getinvolved.qmd)
-:::
-:::
+<section class="home-newsletter" aria-labelledby="newsletter-title">
+  <div class="home-newsletter-inner">
+    <div>
+      <p class="home-eyebrow">Stay connected</p>
+      <h2 id="newsletter-title">Open-science ideas, events, and resources.</h2>
+      <p>Join the RERITE mailing list for community news and opportunities to take part.</p>
+    </div>
+    <div class="home-newsletter-actions">
+      <a class="btn btn-secondary" href="https://groups.google.com/g/rerite/">Subscribe</a>
+      <a href="newsletter.html">Read past newsletters <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+```

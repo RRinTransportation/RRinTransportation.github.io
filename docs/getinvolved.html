@@ -42,23 +42,28 @@ ul.task-list li input[type="checkbox"] {
 
 <nav class="navbar">
   <div class="container">
-    <a class="navbar-brand" href="./index.html" aria-label="Home">
-      <img src="./images/logo_png.png" alt="RERITE Logo">
+    <a class="navbar-brand" href="./index.html" aria-label="RERITE home">
+      <span class="navbar-brand-mark logo-signal--animate">
+        <img src="./images/logo_png.png" width="2115" height="606" alt="">
+        <span class="logo-signal-light logo-signal-light--red" aria-hidden="true"></span>
+        <span class="logo-signal-light logo-signal-light--amber" aria-hidden="true"></span>
+        <span class="logo-signal-light logo-signal-light--green" aria-hidden="true"></span>
+      </span>
     </a>
-    <button class="navbar-toggle" aria-label="Toggle navigation" aria-expanded="false">
-      <span></span>
-      <span></span>
-      <span></span>
+    <button class="navbar-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
     </button>
-    <ul class="navbar-nav">
+    <ul class="navbar-nav" id="primary-navigation">
       <li><a class="nav-link" href="./index.html">Home</a></li>
       <li><a class="nav-link" href="./about.html">About</a></li>
       <li><a class="nav-link" href="./team.html">Team</a></li>
       <li><a class="nav-link" href="./activities.html">Activities</a></li>
       <li><a class="nav-link" href="./newsletter.html">Newsletter</a></li>
       <li class="nav-item dropdown">
-        <a class="nav-link dropdown-toggle" href="#" role="button" aria-haspopup="true" aria-expanded="false">Resources</a>
-        <div class="dropdown-menu" role="menu">
+        <button class="nav-link dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="resources-menu">Resources</button>
+        <div class="dropdown-menu" id="resources-menu">
           <div class="dropdown-container">
             <p class="dropdown-section-label">Collections</p>
             <a class="dropdown-item" href="./awesome-rerite.html">Open datasets and tools</a>
@@ -78,20 +83,42 @@ ul.task-list li input[type="checkbox"] {
     const navbar = document.querySelector('.navbar');
     const toggle = navbar?.querySelector('.navbar-toggle');
     const navList = navbar?.querySelector('.navbar-nav');
+    const dropdown = navbar?.querySelector('.dropdown');
+    const dropdownToggle = navbar?.querySelector('.dropdown-toggle');
+    const mobileBreakpoint = 992;
 
     if (!navbar || !toggle || !navList) {
       return;
     }
 
-    const closeMenu = () => {
+    const closeDropdown = () => {
+      dropdown?.classList.remove('dropdown--open');
+      dropdownToggle?.setAttribute('aria-expanded', 'false');
+    };
+
+    const closeMenu = (restoreFocus = false) => {
       navbar.classList.remove('navbar--open');
       toggle.setAttribute('aria-expanded', 'false');
+      closeDropdown();
+
+      if (restoreFocus) {
+        toggle.focus();
+      }
     };
 
     toggle.addEventListener('click', (event) => {
       event.stopPropagation();
       const isOpen = navbar.classList.toggle('navbar--open');
       toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      if (!isOpen) {
+        closeDropdown();
+      }
+    });
+
+    dropdownToggle?.addEventListener('click', (event) => {
+      event.stopPropagation();
+      const isOpen = dropdown.classList.toggle('dropdown--open');
+      dropdownToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
     });
 
     document.addEventListener('click', (event) => {
@@ -106,8 +133,17 @@ ul.task-list li input[type="checkbox"] {
       }
     });
 
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && navbar.classList.contains('navbar--open')) {
+        closeMenu(true);
+      } else if (event.key === 'Escape' && dropdown?.classList.contains('dropdown--open')) {
+        closeDropdown();
+        dropdownToggle?.focus();
+      }
+    });
+
     window.addEventListener('resize', () => {
-      if (window.innerWidth > 992) {
+      if (window.innerWidth > mobileBreakpoint) {
         closeMenu();
       }
     });
@@ -147,70 +183,70 @@ Status
 </thead>
 <tbody>
 <tr>
-<td>
+<td data-label="Area">
 Communication &amp; Content
 </td>
-<td>
+<td data-label="Role Needed">
 Website Manager / Webmaster
 </td>
-<td>
+<td data-label="Skills / Requirements">
 Familiarity with HTML, basic web design, Quarto, and team coordination
 </td>
-<td>
+<td data-label="Tasks">
 Maintain and update the website, fix broken links, improve layout, and coordinate changes with the team.
 </td>
-<td>
+<td data-label="Status">
 <span class="badge-status badge-open">Searching</span>
 </td>
 </tr>
 <tr>
-<td>
+<td data-label="Area">
 Communication &amp; Content
 </td>
-<td>
+<td data-label="Role Needed">
 Digital Content Manager
 </td>
-<td>
+<td data-label="Skills / Requirements">
 Graphic design and copywriting
 </td>
-<td>
+<td data-label="Tasks">
 Assist with social media calendars and newsletter drafts.
 </td>
-<td>
+<td data-label="Status">
 <span class="badge-status badge-open">Searching</span>
 </td>
 </tr>
 <tr>
-<td>
+<td data-label="Area">
 Data &amp; Research Support
 </td>
-<td>
+<td data-label="Role Needed">
 Data &amp; ML Specialists – Benchmark Datasets
 </td>
-<td>
+<td data-label="Skills / Requirements">
 Python, data cleaning, and ML basics
 </td>
-<td>
+<td data-label="Tasks">
 Help curate and standardize benchmark datasets for the repository.
 </td>
-<td>
+<td data-label="Status">
 <span class="badge-status badge-open">Searching</span>
 </td>
 </tr>
 <tr>
-<td>
+<td data-label="Area">
 Data &amp; Research Support
 </td>
-<td>
+<td data-label="Role Needed">
 Data &amp; ML Specialists – Scientific Study
 </td>
-<td>
+<td data-label="Skills / Requirements">
 Python and data analysis
 </td>
-<td>
+<td data-label="Tasks">
 Contribute to the next scientific study on measuring reproducibility.
 </td>
-<td>
+<td data-label="Status">
 <span class="badge-status badge-open">Searching</span>
 </td>
 </tr>
