@@ -185,7 +185,7 @@ const teamData = {
     { name: "Dr. Bidisha Ghosh", affiliation: "Trinity College Dublin", roles: ["Vice-Chair", "Major Event Coordinator"] },
     { name: "Dr. Silvia Francesca Varotto", affiliation: "École Nationale des Travaux Publics de l'État, LICIT-ECO7", roles: ["Communication Officer"] },
     { name: "Dr. Bahman Madadi", affiliation: "École Nationale des Travaux Publics de l'État, LICIT-ECO7", roles: ["Communication Officer"] },
-    { name: "Zhe Fu", affiliation: "University of California, Berkeley", roles: ["Junior Researcher Engagement Officer"] },
+    { name: "Dr. Zhe Fu", affiliation: "Stanford University", roles: ["Junior Researcher Engagement Officer"] },
     { name: "Dr. Michail Makridis", affiliation: "ETH Zürich", roles: ["Secretary"] }
   ],
   members: [
