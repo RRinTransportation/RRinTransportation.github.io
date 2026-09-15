@@ -46,7 +46,7 @@ anchor-sections: false
 ```
 ::: {.news-card-content}
 ::: {.news-date}
-Opportunity · Deadline Sep 2026
+Opportunity · Deadline Nov 2026
 :::
 
 ### [Call for Interest: Evaluations & Datasets for Transportation Research](https://forms.gle/7ggEkAPZe6QKrNoG7)
@@ -59,8 +59,8 @@ Share your needs and wish lists for upcoming special issues in *Transportation R
 <div class="news-slide">
 ::: {.news-card}
 ```{=html}
-<div class="news-card-visual news-card-visual--graphic visual-ivs" aria-hidden="true">
-  <span>IV 2026</span><strong>Trustworthy &amp;<br>Open Science</strong>
+<div class="news-card-visual">
+  <img src="images/IV2026/IV26-MOST-v2.png" width="1200" height="675" alt="IV 2026 workshop poster teaser: open science brings datasets, benchmarks, and testbeds together" loading="lazy" decoding="async">
 </div>
 ```
 ::: {.news-card-content}
