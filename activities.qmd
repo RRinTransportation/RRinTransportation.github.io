@@ -14,25 +14,6 @@ Explore our past workshops, tutorials, and publications, along with ongoing init
 <div class="post-timeline-marker ongoing">○</div>
 <div class="post-card">
 <div class="post-card-header">
-<span class="post-status ongoing">Future</span>
-<span class="post-date">June 2026</span>
-</div>
-
-### [RERITE: Reproducible Research Prize at hEART 2026](heart-2026-prize.qmd)
-
-We are launching the Reproducible Research Prize 2026, hosted at the hEART Conference 2026 in Paris, recognizing accepted short papers that submit reproducible data, code, and/or models.
-
-**Submit your repository** to be eligible for certificates and recognition at hEART 2026.
-
-[Read Full Post →](heart-2026-prize.qmd){.read-more}
-</div>
-</div>
-
-
-<div class="timeline-post">
-<div class="post-timeline-marker ongoing">○</div>
-<div class="post-card">
-<div class="post-card-header">
 <span class="post-status ongoing">Ongoing</span>
 <span class="post-date">Sep 2024</span>
 </div>
@@ -52,6 +33,22 @@ We are guest-editing a topical collection on "Reproducible Research in Transport
 ## Past Activities
 
 <div class="timeline-section past-section">
+
+<div class="timeline-post">
+<div class="post-timeline-marker">●</div>
+<div class="post-card">
+<div class="post-card-header">
+<span class="post-status past">Past</span>
+<span class="post-date">Sep–Oct 2026</span>
+</div>
+
+### [RERITE at hEART 2026](activities/2026-10-01-heart-2026.qmd)
+
+In Paris, we gave a PhD school lecture on reproducibility, awarded the Reproducible Research Prize, and presented our poster.
+
+[Read Full Post →](activities/2026-10-01-heart-2026.qmd){.read-more}
+</div>
+</div>
 
 <div class="timeline-post">
 

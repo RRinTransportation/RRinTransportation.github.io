@@ -1,0 +1,39 @@
+---
+title: "RERITE at hEART 2026"
+date: 2026-10-01
+categories: [lecture, prize, poster]
+status: past
+---
+
+At hEART 2026 in Paris, we taught a PhD School lecture on reproducible research, awarded our first Reproducible Research Prize, and presented our findings on how often transportation researchers share code and data.
+
+## PhD School lecture
+
+On September 28, Silvia Varotto and Bahman Madadi taught *Reproducible Research in Transportation*. They showed how a colleague could start with a fresh copy of a project and use its README to install the software, run the analysis, and recreate a figure. The slides include an example README and a checklist students can use before submitting a paper.
+
+[Lecture slides (PDF)](../images/hEART26/RR_hEART26.pdf) · [PhD School program](https://heart2026.fr/phd-school)
+
+## Reproducible Research Prize
+
+On October 1, we recognized two teams for documenting how to reproduce their conference papers. Both earned a Structured Reproducibility Level of **SRL 4/5**.
+
+- **Wanrong Hu, Denissa Sari Darmawi Purba, Yusak Susilo, and Constantinos Antoniou** for “From technology comparison to corridor allocation: modelling charging alternatives for battery-electric freight vehicles.”
+- **Qiongdan Hu, Chaopeng Tan, Menglin Yang, and Meng Wang** for “Real-Time Joint Estimation of Queue Dynamics and Arrival Time via a Car-Following-Model-Integrated Unscented Kalman Filter.”
+
+![The hEART 2026 Reproducibility Challenge badge for SRL 4/5.](../images/hEART26/Logo_RRchallenge26.png){width=160 fig-align=center}
+
+[Prize presentation (PDF)](../images/hEART26/Prize_pres.pdf) · [Award certificates (PDF)](../images/hEART26/RERITE_hEART2026_Reproducibility_Prize_Certificate.pdf) · [Prize criteria](../heart-2026-prize.qmd)
+
+## Our poster
+
+On September 30, Silvia Varotto presented our poster, *Measuring the State of Open Science in Transportation Using Large Language Models*. We examined papers published from 2019 to 2024 across seven transportation journals. Of the 10,480 quantitative papers we analyzed, **5% shared a code repository and 4% shared a data repository**.
+
+[View the full-size poster (PDF)](../images/hEART26/RR_hEART_poster.pdf) · [Explore the MOST study and data](https://www.rerite.org/MOST/)
+
+```{=html}
+<figure>
+  <a href="../images/hEART26/RR_hEART_poster.pdf">
+    <img class="img-responsive" src="../images/hEART26/RR_hEART_poster.png" width="640" alt="Open the full-size poster on code and data sharing in transportation research (PDF)" loading="lazy" decoding="async">
+  </a>
+</figure>
+```

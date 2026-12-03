@@ -2,7 +2,8 @@ project:
   type: website
   output-dir: docs
   resources:
-    - images/
+    - images/**
+    - "!images/hEART26/*.pptx"
     - CNAME
 
 website:

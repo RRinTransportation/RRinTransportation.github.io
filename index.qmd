@@ -79,17 +79,17 @@ Explore the workshop program, speakers, resources, link hub, and photo gallery f
 ::: {.news-card}
 ```{=html}
 <div class="news-card-visual news-card-visual--graphic visual-prize" aria-hidden="true">
-  <span>hEART 2026</span><strong>Reproducible<br>Research Prize</strong>
+  <span>hEART 2026</span><strong>Reproducible<br>Research</strong>
 </div>
 ```
 ::: {.news-card-content}
 ::: {.news-date}
-Prize · Paris 2026
+Conference · Sep–Oct 2026
 :::
 
-### [Reproducible Research Prize at hEART 2026](heart-2026-prize.qmd)
+### [RERITE at hEART 2026](activities/2026-10-01-heart-2026.qmd)
 
-Recognizing accepted papers that make their data, code, and models reproducible and reusable.
+Find the PhD school lecture slides, Reproducible Research Prize results, and our poster from hEART in Paris.
 :::
 :::
 </div>
