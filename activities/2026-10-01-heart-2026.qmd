@@ -13,6 +13,10 @@ On September 28, Silvia Varotto and Bahman Madadi taught *Reproducible Research 
 
 [Lecture slides (PDF)](../images/hEART26/RR_hEART26.pdf) · [PhD School program](https://heart2026.fr/phd-school)
 
+### Cite the lecture
+
+Madadi, B., Varotto, S. F., & REproducible Research In Transportation Engineering (RERITE). (2026, September 28). *Reproducible Research in Transportation: Principles, good practices and tangible examples: from methodological clarity to computational reproducibility*. Zenodo. 14th Symposium of the European Association for Research in Transportation (hEART 2026) (hEART), Paris, France. <https://doi.org/10.5281/zenodo.24926618>
+
 ## Reproducible Research Prize
 
 On October 1, we recognized two teams for documenting how to reproduce their conference papers. Both earned a Structured Reproducibility Level of **SRL 4/5**.
