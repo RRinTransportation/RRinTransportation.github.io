@@ -26,18 +26,18 @@ On October 1, we recognized two teams for documenting how to reproduce their con
 
 ![The hEART 2026 Reproducibility Challenge badge for SRL 4/5.](../images/hEART26/Logo_RRchallenge26.png){width=160 fig-align=center}
 
-[Prize presentation (PDF)](../images/hEART26/Prize_pres.pdf) · [Award certificates (PDF)](../images/hEART26/RERITE_hEART2026_Reproducibility_Prize_Certificate.pdf) · [Prize criteria](../heart-2026-prize.qmd)
+[Prize presentation (PDF)](../images/hEART26/Prize_pres.pdf) · [Prize criteria](../heart-2026-prize.qmd)
 
 ## Our poster
 
-On September 30, Silvia Varotto presented our poster, *Measuring the State of Open Science in Transportation Using Large Language Models*. We examined papers published from 2019 to 2024 across seven transportation journals. Of the 10,480 quantitative papers we analyzed, **5% shared a code repository and 4% shared a data repository**.
+On September 30, Silvia Varotto and Bahman Madadi presented our poster, *Measuring the State of Open Science in Transportation Using Large Language Models*. We examined papers published from 2019 to 2024 across seven transportation journals. Of the 10,480 quantitative papers we analyzed, **5% shared a code repository and 4% shared a data repository**.
 
-[View the full-size poster (PDF)](../images/hEART26/RR_hEART_poster.pdf) · [Explore the MOST study and data](https://www.rerite.org/MOST/)
+[View the full-size poster (PDF)](../images/hEART26/RR_hEART_poster_fin.pdf) · [Explore the MOST study and data](https://www.rerite.org/MOST/)
 
 ```{=html}
 <figure>
-  <a href="../images/hEART26/RR_hEART_poster.pdf">
-    <img class="img-responsive" src="../images/hEART26/RR_hEART_poster.png" width="640" alt="Open the full-size poster on code and data sharing in transportation research (PDF)" loading="lazy" decoding="async">
+  <a href="../images/hEART26/RR_hEART_poster_fin.pdf">
+    <img class="img-responsive" src="../images/hEART26/RR_hEART_poster_fin.png" width="640" alt="Open the full-size poster on code and data sharing in transportation research (PDF)" loading="lazy" decoding="async">
   </a>
 </figure>
 ```
