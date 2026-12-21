@@ -1,0 +1,142 @@
+---
+title: "December 2026 Newsletter"
+date: "2026-12-08"
+description: "RERITE Newsletter — December 2026"
+categories: [monthly]
+---
+
+::: {.newsletter-content}
+
+![](../images/logo.jpg){width=50% fig-align="center"}
+
+Dear RERITERs,
+
+Welcome to the newsletter of the **Reproducible Research in Transportation (RERITE)** working group. We’ll use this space to share brief updates, highlight opportunities to collaborate, and recognize the contributions that move our work forward. The goal is to keep it lightweight, useful, and easy to scan.
+
+
+## What we’ve been working on
+
+- **[Measuring Open Science in Transportation (MOST)](https://www.rerite.org/MOST)**
+
+  Our new [study]( https://doi.org/10.1016/j.trc.2026.106024) that utilizes Large Language Models (LLMs) to measure the adoption of open science practices across thousands of transportation research papers has been recently published in Transportation Research Part C. [Descriptive statistics](https://www.rerite.org/MOST/stats.html) and a [visualisation tool](https://www.rerite.org/MOST/explorer.html) allow readers and reviewers to explore the data and code availability state in the field.
+
+![Features considered for data and code availability in MOST](../images/Newsletter/2026-12/most-availability.jpeg){width=100% fig-align="center"}
+
+- **[Topical collection on Reproducible Research in Transportation](https://link.springer.com/collections/dgachijbgi)**
+
+  This collection in European Transport Research Review aims to highlight the importance of reproducibility in transportation research, fostering advancements and enhancing the credibility of scientific findings. Six studies are already published, while others are still under review.
+
+![FleetPy mobility-on-demand simulation model](../images/Newsletter/2026-12/fleetpy.png){width=100% fig-align="center"}
+
+
+- **[IEEE ITSC 2026 Workshop](https://i24motion.org/camp2026)**
+
+  The Trajectory Data Camp 2026 workshop, co-organized by RERITE, brought together leading researchers and practitioners working on trajectory data collection, analytics, and real-world ITS applications. The goal was to translate data into safer and more efficient transportation systems.
+
+- **[hEART 2026 Lecture](https://heart2026.fr/phd-school)**
+
+  A lecture dedicated to reproducible research in transportation was given during the PhD school. The objectives were (1) to introduce the fundamental concepts of reproducible research, (2) to guide the documentation of data and projects, and (3) to encourage collaboration within the transportation community. The presentation is available on the website.
+
+![Common challenges to reproducibility](../images/Newsletter/2026-12/reproducibility-slide.png){width=100% fig-align="center"}
+
+- **[hEART 2026 Prize](https://www.rerite.org/heart-2026-prize.html)**
+
+  This prize recognized short papers presented at hEART 2026 that submitted reproducible data, code, and/or models to RERITE. A reproducibility badge (SRL 4-5) was awarded to 11 submissions (see below). The prize was awarded to Qiongdan Hu (TU Dresden) and Wanrong Hu (BOKU) for their remarkable efforts to document their repositories.
+
+![hEART 2026 SRL 4/5 reproducibility badge](../images/hEART26/Logo_RRchallenge26.png){width=35% fig-align="center"}
+
+
+## What’s coming up
+
+- **[IEEE Big Data 2026, Traffic Flow Bench](https://www.kaggle.com/competitions/2026-ieee-big-data-traffic-flow-bench )**
+
+  A challenge on open transportation benchmark bringing together real-world data, traffic-flow modeling, AI/ML, and reproducible evaluation. More than 800 teams have registered. Presentations and awards will be given at IEEE BigData 2026 in Phoenix, Arizona on 14-17 December 2026.
+
+- **[Transportation Science Special Issue on Railway Challenges, Reproducibility, and Computational Breakthroughs](https://pubsonline.informs.org/page/trsc/calls-for-papers)**
+
+  A new special issue connecting real-world railway challenge problems, open datasets, reproducible computational research, and advances in optimization and AI. The submission deadline is 30 September 2027.
+
+- **[Transportation Engineering Special Issue on Open Science in Transportation](https://www.sciencedirect.com/special-issue/337680/open-science-in-transportation-establishing-a-foundation-for-transparent-reproducible-and-collaborative-research)**
+
+  A new special issue focused on establishing a foundation for transparent, reproducible, and collaborative research in the field. Topics of interest include open research practices (data, software, models), replication studies, reproducibility metrics, and the implications of AI for open science. The submission deadline is 28 February 2027. Full details can be found on the [Special Issue page](https://www.sciencedirect.com/special-issue/337680/open-science-in-transportation-establishing-a-foundation-for-transparent-reproducible-and-collaborative-research).
+
+
+## Ways to get involved
+
+
+### Call for interest: special issue on “Evaluations & datasets for transportation research”
+
+We are collecting needs and wish lists in preparation of two special issues that will be published on Transportation Research: Part C (TRC) and IEEE Transactions on Intelligent Transportation Systems (T-ITS). Please fill out this [Google form](https://forms.gle/7ggEkAPZe6QKrNoG7) by 31 January 2027.
+
+
+### Call for nominations: your papers for reproducibility student projects
+
+As part of our initiative to promote transparency and reproducibility in transportation research, we are offering a series of Master’s projects focused on reproducing influential papers. If you would like to nominate one of your papers for reproducibility, please fill out this [Google form](https://forms.gle/Yv2i3EoPYoBoPDhr8).
+
+
+### Call for volunteers
+
+We’re looking for volunteers to support several initiatives across communications, data, and open science. If you are interested in any of the roles listed below, please fill out this [Google form](https://docs.google.com/forms/d/e/1FAIpQLSeCnzBI1E76eOK-p_UTNsJrtcbflaLrngPwqyGkoD_Jd-T23g/viewform?usp=header).
+
+**Communication & Content**
+
+- Website Manager – Familiarity with basic design in HTML to maintain site updates, fix broken links and improve layout.
+- Digital Content Manager – Familiarity with graphic design and copywriting to assist with social media calendars and newsletter drafts.
+
+**Data & Research Support**
+
+- Data & ML Specialists – Benchmark Datasets – Familiarity with Python, data cleaning, and ML basics to help curate and standardize benchmark datasets for the repository.
+- Data & ML Specialists – Scientific Study – Familiarity with Python and data analysis to contribute to the next study on measuring reproducibility.
+
+
+## Shout-outs & thanks
+
+Heartfelt congratulations to the winners of the first reproducible research prize and to the recipients of the reproducible badge at hEART 26:
+
+- Qiongdan Hu (TU Dresden) – winner
+- Wanrong Hu (BOKU) – winner
+- Candice Baud (EPFL)
+- Anne-Valérie Preto (EPFL)
+- Chenghua Yang (TU Delft)
+- Yahan Lu (TU Delft)
+- Hassan Idoudi (VEDECOM)
+- Junyi Ji (Vanderbilt University)
+- Fatemeh Rashidi (ENTPE)
+- Martin De Jaeghere (ENTPE)
+- Tristan Lemoalle (ENTPE)
+
+
+## Resources & links
+
+- [Awesome-RERITE](https://www.rerite.org/awesome-rerite.html) a list of open datasets and tools in transportation research
+- [Data Explorer](https://www.rerite.org/MOST/explorer.html) a dashboard to explore papers with available data or code.
+- [Hands-on Tutorial](https://www.rerite.org/itsc24-rr-tutorial/) step-by-step guidance on reproducible workflows in transportation research. 
+
+![Awesome-RERITE resource page](../images/Newsletter/2026-12/awesome-rerite.jpeg){width=100% fig-align="center"}
+
+***
+Join our main communication space -- Discord  
+Link: <https://discord.gg/4Tyfy7Fqp>  
+Would you like to share any resources, news, or events of interest?
+
+***
+## Contact
+
+**Newsletter Manager**
+
+Sunbola Zatmi Kanj
+
+<sunbola.z@gmail.com>
+
+**Communication Officer**
+
+Silvia Varotto
+
+<silviafrancesca.varotto@entpe.fr>
+
+Join our
+[mailing list](https://groups.google.com/g/rerite/)
+and
+[LinkedIn group](https://www.linkedin.com/groups/10084451).
+
+:::
