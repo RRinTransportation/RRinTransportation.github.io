@@ -91,10 +91,10 @@ A curated list of awesome open datasets and benchmarks in transportation researc
 ## Traffic Control
 
 ### Freeway Traffic Control
-- **[Flow-Lite](https://github.com/mit-wu-lab/automatic_vehicular_control)** — lightweight sibling of [Flow](https://flow-project.github.io) without RLlib, ideal for rapid freeway controller prototyping. [Flow project repository](https://github.com/flow-project/flow).
+- **[Flow-Lite](https://github.com/mit-wu-lab/automatic_vehicular_control)** — lightweight sibling of [Flow](https://flow-project.github.io) without RLlib, ideal for rapid freeway controller prototyping. [Flow project repository](https://github.com/flow-project/flow). **[RL]**
 
 ### Urban Traffic Control
-- **[Intersection Zoo](https://github.com/mit-wu-lab/IntersectionZoo)** — ICLR 2025 benchmark for multi-agent eco-driving at signalized intersections. [Paper](https://openreview.net/forum?id=XoulHHQGFi).
+- **[Intersection Zoo](https://github.com/mit-wu-lab/IntersectionZoo)** — ICLR 2025 benchmark for multi-agent eco-driving at signalized intersections. [Paper](https://openreview.net/forum?id=XoulHHQGFi). **[RL]**
 
 
 ## Sensor Network
@@ -119,7 +119,7 @@ _General-purpose simulators that complement the DTA-focused resources above._
 - **[FleetPy](https://github.com/TUM-VT/FleetPy)** — open-source fleet simulation framework (seven-plus reference projects and counting!).
 
 ## Optimization
-- **[RL4CO](https://rl4co.readthedocs.io/en/latest/docs/content/intro/environments/)** — reinforcement-learning-for-combinatorial-optimization environments collected under one documented roof.
+- **[RL4CO](https://rl4co.readthedocs.io/en/latest/docs/content/intro/environments/)** — reinforcement-learning-for-combinatorial-optimization environments collected under one documented roof. **[RL]**
 
 ## Transportation and AI
 
@@ -148,15 +148,17 @@ _Still one of the hottest intersections between AI and transportation — here a
 
 ## How to Contribute?
 
-If you have a dataset or benchmark to contribute, you can:
+If you have a resource to contribute, you can:
 
-1. Open an [issue](https://github.com/RRinTransportation/awesome-rerite/issues)
+1. Use the [structured suggestion form](https://github.com/RRinTransportation/awesome-rerite/issues/new?template=suggest-resource.yml). Valid submissions can create a source pull request for human review; otherwise maintainers can review the issue.
 
 2. [Submit a pull request](https://github.com/RRinTransportation/awesome-rerite/pulls) (see the [contribution guidelines](https://github.com/RRinTransportation/awesome-rerite/blob/main/CONTRIBUTING.md))
 
 3. Contact me via [email](junyi.ji@vanderbilt.edu)
 
 Changes merged here are synchronized to [rerite.org/awesome-rerite](https://rerite.org/awesome-rerite) through a reviewable website pull request.
+
+**[RL]** — reinforcement learning resources.
 
 ---
 Maintained by [Junyi Ji](https://www.jijunyi.com/), Views are my own.
