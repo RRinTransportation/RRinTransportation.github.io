@@ -1,0 +1,60 @@
+name: Sync awesome-rerite
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: sync-awesome-rerite
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: RRinTransportation/awesome-rerite
+          ref: main
+          path: .awesome-rerite-upstream
+          persist-credentials: false
+      - name: Compare source
+        id: source
+        shell: bash
+        run: |
+          sha=$(git -C .awesome-rerite-upstream rev-parse HEAD)
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          if cmp -s .awesome-rerite-upstream/README.md _awesome-rerite.md; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            test -s .awesome-rerite-upstream/README.md
+            cp .awesome-rerite-upstream/README.md _awesome-rerite.md
+            printf '%s\n' "$sha" > awesome-rerite-revision.txt
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: quarto-dev/quarto-actions/setup@v2
+        if: steps.source.outputs.changed == 'true'
+        with:
+          version: 1.8.26
+      - name: Render and check the page
+        if: steps.source.outputs.changed == 'true'
+        run: |
+          quarto render awesome-rerite.qmd --no-execute
+          test -s docs/awesome-rerite.html
+          grep -q 'awesome-rerite' docs/awesome-rerite.html
+      - name: Open a reviewable update
+        if: steps.source.outputs.changed == 'true'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: automation/sync-awesome-rerite
+          commit-message: Sync awesome-rerite
+          title: Sync awesome-rerite
+          body: "Updates the list from RRinTransportation/awesome-rerite at ${{ steps.source.outputs.sha }}. Review content and rendered page before merging."
+          add-paths: |
+            _awesome-rerite.md
+            awesome-rerite-revision.txt
+            docs/awesome-rerite.html
